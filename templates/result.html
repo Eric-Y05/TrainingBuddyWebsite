@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>分析结果</title></head>
+<body>
+    <h1>分析结果</h1>
+    <p>{{ analysis.overall }}</p>
+    <ul>
+    {% for item in analysis.feedback %}
+        <li>风险: {{ item.risk }} - 建议: {{ item.advice }}</li>
+    {% endfor %}
+    </ul>
+    <a href="/download/{{ video_url }}">下载标注视频（含示意图）</a>
+</body>
+</html>
